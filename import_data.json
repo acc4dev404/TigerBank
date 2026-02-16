@@ -1,0 +1,19 @@
+[ {
+  "id" : "26a073db-a912-4c8f-b048-d2aeba4b1a73",
+  "type" : "INCOME",
+  "accountId" : "05d024b3-6974-456a-b6ac-2fee32ff8721",
+  "categoryId" : "a9d5be89-6bfb-463e-83fb-d7484928d6a7",
+  "categoryName" : "Подарки",
+  "amount" : 1000,
+  "date" : [ 2026, 2, 16 ],
+  "description" : ""
+}, {
+  "id" : "1129927f-2ec2-44b7-93a4-e4701cd00c5a",
+  "type" : "INCOME",
+  "accountId" : "05d024b3-6974-456a-b6ac-2fee32ff8721",
+  "categoryId" : "b7bded24-a3c8-4183-870f-2d7fe46faca7",
+  "categoryName" : "Зарплата",
+  "amount" : 25000,
+  "date" : [ 2026, 2, 16 ],
+  "description" : ""
+} ]
